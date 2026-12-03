@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.pyright]
+extraPaths = ["."]
+
+[tool.pylint.main]
+source-roots = ["."]
+init-hook = 'import sys; sys.path.append(".")'
+
+
