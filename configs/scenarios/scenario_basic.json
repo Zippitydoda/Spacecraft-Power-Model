@@ -1,0 +1,8 @@
+{
+  "name": "basic_constant_load",
+  "orbits": 1,
+  "time_step_s": 10,
+  "initial_soc": 0.80,
+  "default_activity": "charging",
+  "events": []
+}

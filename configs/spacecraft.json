@@ -1,0 +1,85 @@
+{
+  "name": "Earth-Imager-100kg",
+  "orbit": {
+    "altitude_km": 500.0
+  },
+  "solar_array": {
+    "max_power_w": 200.0
+  },
+  "battery": {
+    "capacity_wh": 500.0,
+    "min_soc": 0.30
+  },
+  "components": {
+    "flight_computer": { "idle": 10, "low": 15, "medium": 20, "high": 25 },
+    "reaction_wheels": { "off": 0, "low": 2, "medium": 20, "high": 40 },
+    "star_tracker":    { "off": 0, "low": 5 },
+    "gps_receiver":    { "off": 0, "low": 3 },
+    "camera":          { "off": 0, "low": 10, "high": 60 },
+    "data_processor":  { "off": 0, "low": 20, "medium": 50, "high": 80 },
+    "radio":           { "idle": 2, "low": 8, "high": 90 },
+    "heaters":         { "off": 0, "low": 10 }
+  },
+  "activities": {
+    "charging": {
+      "solar_factor": 1.0,
+      "modes": {
+        "flight_computer": "idle",
+        "reaction_wheels": "low",
+        "star_tracker": "low",
+        "gps_receiver": "low",
+        "camera": "off",
+        "data_processor": "off",
+        "radio": "low"
+      }
+    },
+    "slewing": {
+      "solar_factor": 0.0,
+      "modes": {
+        "flight_computer": "medium",
+        "reaction_wheels": "high",
+        "star_tracker": "low",
+        "gps_receiver": "low",
+        "camera": "off",
+        "data_processor": "off",
+        "radio": "low"
+      }
+    },
+    "imaging": {
+      "solar_factor": 0.0,
+      "modes": {
+        "flight_computer": "high",
+        "reaction_wheels": "low",
+        "star_tracker": "low",
+        "gps_receiver": "low",
+        "camera": "high",
+        "data_processor": "off",
+        "radio": "low"
+      }
+    },
+    "processing": {
+      "solar_factor": 1.0,
+      "modes": {
+        "flight_computer": "medium",
+        "reaction_wheels": "low",
+        "star_tracker": "low",
+        "gps_receiver": "low",
+        "camera": "off",
+        "data_processor": "high",
+        "radio": "low"
+      }
+    },
+    "downlinking": {
+      "solar_factor": 0.0,
+      "modes": {
+        "flight_computer": "medium",
+        "reaction_wheels": "low",
+        "star_tracker": "low",
+        "gps_receiver": "low",
+        "camera": "off",
+        "data_processor": "off",
+        "radio": "high"
+      }
+    }
+  }
+}
